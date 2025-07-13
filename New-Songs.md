@@ -10,4 +10,4 @@
 - ΓΙΑ ΤΟ ΓΙΝΑΤΙ ΣΟΥ ΜΩΡΗ, [Video](https://youtu.be/aJ-lEfk4T9I?si=0bniGh3zgto9wmoB)
 - ΤΟ ΠΑΙΧΝΙΔΙ ΤΟΥ ΑΜΕΡΙΚΑΝΟΥ, [Video](https://youtu.be/Zb3bw8fmyik?si=bdJWU9gFDmk-ATU5)
 - Του κόσμου το περίγελο, [Video](https://youtu.be/vwvT-s0SDw8?si=UFvL7ngcH3AwxpLq)
-- 
+- Το βαπόρι απ' την Περσία [Video](https://www.youtube.com/watch?v=WO9AkkMg5GE) [Kithara.to](https://kithara.to/stixoi/MTIwNjkwNDY2/to-bapori-ap-tin-tsitsanis-basilis-lyrics)
