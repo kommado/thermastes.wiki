@@ -11,3 +11,4 @@
 - ΤΟ ΠΑΙΧΝΙΔΙ ΤΟΥ ΑΜΕΡΙΚΑΝΟΥ [Video](https://youtu.be/Zb3bw8fmyik?si=bdJWU9gFDmk-ATU5)
 - Του κόσμου το περίγελο [Video](https://youtu.be/vwvT-s0SDw8?si=UFvL7ngcH3AwxpLq)
 - Το βαπόρι απ' την Περσία [Video](https://www.youtube.com/watch?v=WO9AkkMg5GE) [Kithara.to](https://kithara.to/stixoi/MTIwNjkwNDY2/to-bapori-ap-tin-tsitsanis-basilis-lyrics)
+- Κρασοπινω [Video](https://youtu.be/CMWes-4Ke4M?si=Tw8Sfx3oTKSt-_p_)
