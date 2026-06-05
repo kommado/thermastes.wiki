@@ -14,7 +14,7 @@
 - Κρασοπινω [Video](https://youtu.be/CMWes-4Ke4M?si=Tw8Sfx3oTKSt-_p_)
 - Το πορτοφολι [Video](https://www.youtube.com/watch?v=GqnrdU568Yk)
 - Σκύλα [Βίδεο](https://youtu.be/pE7LHOYiIzg?si=AX16S31b8Jrx5b7h)
-- Άτακτη [Βιδέο](https://www.youtube.com/watch?v=a5R9iUiVMj8)
+- Άτακτη [Βίδεο](https://www.youtube.com/watch?v=a5R9iUiVMj8)
 - Όσοι έχουνε πολλά λεφτά [Βίδεο](https://www.youtube.com/watch?v=8bmJBCs6j6w)
 - Φραγκοσυριανή
 - Μπουζούκι μου διπλόχορδο
